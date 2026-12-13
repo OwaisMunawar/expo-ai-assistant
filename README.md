@@ -3,7 +3,7 @@
 **A streaming, multi-model AI chat app for iOS, Android and web, built with one Expo codebase.** Claude, GPT and Gemini are behind a single server route that keeps your API key off the device.
 
 [![CI](https://github.com/OwaisMunawar/expo-ai-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/OwaisMunawar/expo-ai-assistant/actions/workflows/ci.yml)
-![Expo SDK 57](https://img.shields.io/badge/Expo_SDK-57-000?logo=expo)
+![Expo SDK 58](https://img.shields.io/badge/Expo_SDK-58-000?logo=expo)
 ![Platforms](https://img.shields.io/badge/platforms-iOS%20%7C%20Android%20%7C%20Web-blue)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -49,7 +49,7 @@ The code is organised by feature (`src/features/chat`, `src/features/conversatio
 
 | Area        | Choice                                                                                          |
 | ----------- | ----------------------------------------------------------------------------------------------- |
-| App         | Expo SDK 57, React Native 0.86, React 19, Expo Router (typed routes), React Compiler            |
+| App         | Expo SDK 58, React Native 0.88, React 19, Expo Router (typed routes), React Compiler            |
 | AI          | AI SDK v7 (`ai`, `@ai-sdk/react`), Vercel AI Gateway                                            |
 | Server      | Expo API routes, deployable with EAS Hosting                                                    |
 | Validation  | zod                                                                                             |

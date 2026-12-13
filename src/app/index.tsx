@@ -59,7 +59,7 @@ export default function ChatsScreen() {
               </Text>
               <PromptGrid onPick={(p) => startChat(p.id)} />
             </View>
-          ) : null
+          ) : undefined
         }
         renderItem={({ item }) => (
           <Pressable
